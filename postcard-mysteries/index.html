@@ -25,7 +25,11 @@ h1{margin:0;font:800 clamp(28px,6vw,40px)/1.15 Georgia,"Nanum Myeongjo",serif;le
 .sub{margin:4px 0 0;color:#d6e1de}
 .status{display:inline-block;margin:22px 0 8px;padding:4px 12px;border-radius:14px;background:var(--red);color:#fff;font-size:13px;font-weight:700}
 p.lead{font-size:17px;margin:8px 0 28px}
+.trips{display:grid;gap:18px}
+.note{color:var(--muted);margin:0 0 16px}
+.card .who{display:table;margin:4px 0 4px;padding:1px 9px;border-radius:10px;background:#0e1a20;color:#f1dca6;font-size:12px;font-weight:700}
 .card{display:grid;grid-template-columns:150px 1fr;gap:16px;background:var(--paper);color:var(--paperInk);padding:14px;border-radius:3px;box-shadow:0 8px 20px #0007;transform:rotate(-.5deg)}
+.trips .card:nth-child(even){transform:rotate(.5deg)}
 .card img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
 .card b{font:800 20px/1.2 Georgia,serif}
 .card small{display:block;color:#5c564d}
@@ -57,14 +61,59 @@ html:not([lang=ko]) [data-l=ko],html:not([lang=en]) [data-l=en]{display:none!imp
   <p class="lead" data-l="ko">엽서 한 장이 사건 하나. 대학생 한지우와 친구 서도윤이 떠나는 여행마다 사건이 기다립니다. 단서를 모으고, 거짓말을 가려내고, 누구를 믿을지 고르세요. 당신의 선택에 따라 결말이 달라집니다.</p>
   <p class="lead" data-l="en">One postcard, one case. Wherever college student Han Jiwoo and his friend Seo Doyoon travel, a mystery is waiting. Gather clues, spot the lies, and decide who to trust. Your choices change how it ends.</p>
 
-  <div class="card">
-    <img src="../images/fog-island.webp" alt="">
-    <div>
-      <small data-l="ko">첫 번째 여행지 · 연무도</small><small data-l="en">First destination · Yeonmu Island</small>
-      <b data-l="ko">안개섬에서의 사흘</b><b data-l="en">Three Days on Fog Island</b>
-      <p data-l="ko">여행 온 대학생 한지우는 안개에 갇힌 섬에서 사라진 사람을 찾아야 한다.</p>
-      <p data-l="en">Han Jiwoo, a college student on a trip, must find a missing man on an island trapped in fog.</p>
-      <small data-l="ko">약 25분 · 결말 5개 · 한국어/영어</small><small data-l="en">About 25 min · 5 endings · Korean/English</small>
+  <h2 data-l="ko">여행지 · 1부 「노출」</h2><h2 data-l="en">Destinations · Part 1: Exposure</h2>
+  <p class="note" data-l="ko">여행을 하나 마칠 때마다 다음 여행지가 열립니다. 모든 여행지는 한국어와 영어로 즐길 수 있어요.</p>
+  <p class="note" data-l="en">Finish one trip to unlock the next. Every destination is playable in Korean and English.</p>
+  <div class="trips">
+    <div class="card">
+      <img src="../images/fog-island.webp" alt="" loading="lazy">
+      <div>
+        <small data-l="ko">1번째 여행지 · 연무도</small><small data-l="en">Destination 1 · Yeonmu Island</small>
+        <b data-l="ko">안개섬에서의 사흘</b><b data-l="en">Three Days on Fog Island</b>
+        <p data-l="ko">여행 온 대학생 한지우는 안개에 갇힌 섬에서 사라진 사람을 찾아야 한다.</p>
+        <p data-l="en">A getaway to a fog-wrapped island turns into a search for a man who vanished overnight.</p>
+        <small data-l="ko">6장 · 약 25분 · 결말 5개</small><small data-l="en">6 chapters · about 25 min · 5 endings</small>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../images/gyeongju.webp" alt="" loading="lazy">
+      <div>
+        <small data-l="ko">2번째 여행지 · 경주</small><small data-l="en">Destination 2 · Gyeongju</small>
+        <b data-l="ko">달빛 사진전</b><b data-l="en">The Moonlight Exhibition</b>
+        <p data-l="ko">대상작 속 그 사람은, 1년 전에 사라졌다.</p>
+        <p data-l="en">The person in the winning photo vanished a year ago.</p>
+        <small data-l="ko">6장 · 약 25분 · 결말 5개</small><small data-l="en">6 chapters · about 25 min · 5 endings</small>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../images/otaru.webp" alt="" loading="lazy">
+      <div>
+        <small data-l="ko">3번째 여행지 · 오타루</small><small data-l="en">Destination 3 · Otaru</small>
+        <b data-l="ko">눈길 위의 등불</b><b data-l="en">A Lantern on the Snow Road</b>
+        <p data-l="ko">눈 축제 전날 밤, 운하에 띄울 첫 등불을 만든 유리 장인이 사라졌다.</p>
+        <p data-l="en">The night before the snow festival, the glassblower who made the first lantern for the canal vanishes.</p>
+        <small data-l="ko">7장 · 약 25분 · 결말 5개</small><small data-l="en">7 chapters · about 25 min · 5 endings</small>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../images/kanazawa.webp" alt="" loading="lazy">
+      <div>
+        <small data-l="ko">4번째 여행지 · 가나자와</small><small data-l="en">Destination 4 · Kanazawa</small><span class="who" data-l="ko">미오의 여행</span><span class="who" data-l="en">Mio's journey</span>
+        <b data-l="ko">비 오는 날의 금박</b><b data-l="en">Gold Leaf on a Rainy Day</b>
+        <p data-l="ko">열두 해 전 깨진 찻사발이 금빛 선을 두르고 돌아왔다. 한국어 카드 한 장과 함께.</p>
+        <p data-l="en">A tea bowl broken twelve years ago comes home, its cracks traced in gold, with a card in Korean.</p>
+        <small data-l="ko">4장 · 약 18분 · 결말 3개</small><small data-l="en">4 chapters · about 18 min · 3 endings</small>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../images/busan.webp" alt="" loading="lazy">
+      <div>
+        <small data-l="ko">5번째 여행지 · 부산</small><small data-l="en">Destination 5 · Busan</small>
+        <b data-l="ko">얼굴을 보는 밤</b><b data-l="en">Face to Face in the Sea Fog</b>
+        <p data-l="ko">사진제 개막 전날 밤, 혼자 올라갔다는 전망대 아래에서 신인 사진가가 발견됐다.</p>
+        <p data-l="en">The night before the photo festival, a young photographer is found below a lookout she supposedly climbed alone.</p>
+        <small data-l="ko">6장 · 약 27분 · 결말 5개</small><small data-l="en">6 chapters · about 27 min · 5 endings</small>
+      </div>
     </div>
   </div>
 
